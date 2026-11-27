@@ -46,6 +46,10 @@ See the [documentation](https://elmarath.com/docs/extended-affiliation-system) f
 | `ExtendedAffiliationSystem` | Runtime | Group data assets, deciders, metadata, components, the actor interface, Blueprint helper nodes and the debug view |
 | `ExtendedAffiliationSystemEditor` | Editor | The Affiliation Preview and the group asset's details customization |
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
 Made by [Elmarath](https://elmarath.com/).
