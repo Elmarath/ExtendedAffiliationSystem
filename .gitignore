@@ -1,0 +1,41 @@
+# Unreal Engine build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Compiled / generated files
+*.dylib
+*.dll
+*.so
+*.pdb
+*.lib
+*.a
+*.o
+*.obj
+*.exp
+*.ilk
+*.modules
+*.target
+*.patch_*
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+*.code-workspace
+compile_commands.json
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db

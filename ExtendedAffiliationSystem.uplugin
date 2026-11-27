@@ -1,0 +1,35 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Extended Affiliation System",
+	"Description": "Modular data oriented affiliation system",
+	"Category": "Gameplay",
+	"CreatedBy": "Elmarath",
+	"CreatedByURL": "https://elmarath.com/",
+	"DocsURL": "https://elmarath.com/docs/extended-affiliation-system",
+	"MarketplaceURL": "",
+	"SupportURL": "https://elmarath.com/",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ExtendedAffiliationSystem",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "ExtendedAffiliationSystemEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModularGameplay",
+			"Enabled": true
+		}
+	]
+}

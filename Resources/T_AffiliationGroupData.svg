@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- The group -->
+  <circle cx="12" cy="18" r="7" fill="#9A9A9A"/>
+  <circle cx="52" cy="18" r="7" fill="#9A9A9A"/>
+  <path fill="#9A9A9A" d="M2 40V36C2 31 6.5 28 12 28C13.8 28 15.5 28.3 17 29C15 31 14 33.5 14 36.5V40Z"/>
+  <path fill="#9A9A9A" d="M62 40V36C62 31 57.5 28 52 28C50.2 28 48.5 28.3 47 29C49 31 50 33.5 50 36.5V40Z"/>
+  <circle cx="32" cy="13" r="10" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M17 40V37C17 30 23.7 26 32 26C40.3 26 47 30 47 37V40Z"/>
+  <!-- Its attitudes: friendly white, neutral grey, hostile dark -->
+  <rect x="4" y="48" width="16" height="12" rx="2" fill="#FFFFFF"/>
+  <rect x="24" y="48" width="16" height="12" rx="2" fill="#9A9A9A"/>
+  <rect x="44" y="48" width="16" height="12" rx="2" fill="#5E5E5E"/>
+</svg>
